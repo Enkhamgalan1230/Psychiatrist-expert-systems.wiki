@@ -7,7 +7,6 @@ The reasoning occurs in functions like check_disorders_with_threshold (which eva
 It demonstrates a backward chaining flavour because, for each potential disorder, the system checks the “if” conditions (the required symptoms) that are yet to be confirmed and asks the user about them. In other words, it begins with a hypothesis (“Could it be this disorder?”) and works backwards to verify or refute the necessary facts (symptoms). If the user denies enough required symptoms, that disorder is eliminated; if the user affirms enough, the diagnosis is finalised.
 
 ID | Functional Requirement | Met?
-
 1|The system shall greet the user and ask how they feel. | ✅
 2|The system shall parse the user’s input and identify relevant symptoms. |✅
 3|The system shall determine which disorders reference those symptoms. |✅
