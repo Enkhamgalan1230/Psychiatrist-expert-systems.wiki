@@ -6,6 +6,7 @@ The reasoning occurs in functions like check_disorders_with_threshold (which eva
 
 It demonstrates a backward chaining flavour because, for each potential disorder, the system checks the “if” conditions (the required symptoms) that are yet to be confirmed and asks the user about them. In other words, it begins with a hypothesis (“Could it be this disorder?”) and works backwards to verify or refute the necessary facts (symptoms). If the user denies enough required symptoms, that disorder is eliminated; if the user affirms enough, the diagnosis is finalised.
 
+All the Symptoms are collected from NHS website or trustworthy sources. Gathered document can be found [here.](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/41fa27d9629b95d9682ba0727bac92813242dfac/Symptoms.docx)
 
 | ID  | Functional Requirement                                                   | Met |
 |-----|--------------------------------------------------------------------------|-----|
