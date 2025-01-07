@@ -28,3 +28,8 @@ It demonstrates a backward chaining flavour because, for each potential disorder
 | 5   | The system should be stable and reliable over prolonged usage.               | ✅ |
 | 6   | The system should be maintainable and allow for updates to the knowledge base.| ✅ |
 | 7   | The system should be accessible to users via a simple text-based interface.   | ✅ |
+
+
+# **Example usage:**
+
+![Test SS](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/faf212b30cbeed2d90e25d9286f5874310dd4b8c/Screenshot%202025-01-07%20195100.png)
