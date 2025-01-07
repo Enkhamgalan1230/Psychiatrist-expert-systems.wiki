@@ -32,7 +32,7 @@ It demonstrates a backward chaining flavour because, for each potential disorder
 
 # **Example usage:**
 
-![Test SS](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/faf212b30cbeed2d90e25d9286f5874310dd4b8c/Test.png)
+![Test SS](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/41fa27d9629b95d9682ba0727bac92813242dfac/Test.png)
 
 ## CO652
 
