@@ -40,6 +40,8 @@ All the symptoms are collected from the NHS website or trustworthy sources. Gath
 ![Test SS1](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/f1a19d59f620ce9a1d0a9a37e72d0fa57c613dd8/Test%20Screenshot/1a.png)
 ![Test SS2](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/f1a19d59f620ce9a1d0a9a37e72d0fa57c613dd8/Test%20Screenshot/2a.png)
 ![Test SS3](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/f1a19d59f620ce9a1d0a9a37e72d0fa57c613dd8/Test%20Screenshot/3a.png)
+
+
 Team members:
 
 1. Enkh-Amgalan Enkhbayar 22135347
