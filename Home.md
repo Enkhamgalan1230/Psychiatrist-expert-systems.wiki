@@ -6,7 +6,9 @@ The reasoning occurs in functions like check_disorders_with_threshold (which eva
 
 It demonstrates a backward chaining flavour because, for each potential disorder, the system checks the “if” conditions (the required symptoms) that are yet to be confirmed and asks the user about them. In other words, it begins with a hypothesis (“Could it be this disorder?”) and works backwards to verify or refute the necessary facts (symptoms). If the user denies enough required symptoms, that disorder is eliminated; if the user affirms enough, the diagnosis is finalised.
 
-All the Symptoms are collected from NHS website or trustworthy sources. Gathered document can be found [here.](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/41fa27d9629b95d9682ba0727bac92813242dfac/Symptoms.docx)
+And based on the finalised disorder, it chains to more advice based on user's decision. It asks question and gives advice for the user. So that, it will be another form of chaining.
+
+All the symptoms are collected from the NHS website or trustworthy sources. Gathered document can be found [here.](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/41fa27d9629b95d9682ba0727bac92813242dfac/Symptoms.docx)
 
 | ID  | Functional Requirement                                                   | Met |
 |-----|--------------------------------------------------------------------------|-----|
@@ -18,7 +20,9 @@ All the Symptoms are collected from NHS website or trustworthy sources. Gathered
 | 6   | The system shall finalise a single disorder if its match ratio is ≥60%.  | ✅  |
 | 7   | The system shall allow the user to narrow down multiple possible matches.| ✅  |
 | 8   | The system shall display a concluding summary and disclaimer.            | ✅  |
-
+| 9   | The system shall ask further questions based on final disorder.          | ✅  |
+| 10  | The system shall display a concluding more advice on the disorder.       | ✅  |
+| 11  | The system stops straight away if user says 'suicide'.                   | ✅  |
 
 | ID  | Non-Functional Requirement                                                   | Met |
 |--------|------------------------------------------------------------------------------|-----|
@@ -33,10 +37,9 @@ All the Symptoms are collected from NHS website or trustworthy sources. Gathered
 
 # **Example usage:**
 
-![Test SS](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/41fa27d9629b95d9682ba0727bac92813242dfac/Test.png)
-
-## CO652
-
+![Test SS1](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/f1a19d59f620ce9a1d0a9a37e72d0fa57c613dd8/Test%20Screenshot/1a.png)
+![Test SS2](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/f1a19d59f620ce9a1d0a9a37e72d0fa57c613dd8/Test%20Screenshot/2a.png)
+![Test SS3](https://github.com/Enkhamgalan1230/Psychiatrist-expert-systems/blob/f1a19d59f620ce9a1d0a9a37e72d0fa57c613dd8/Test%20Screenshot/3a.png)
 Team members:
 
 1. Enkh-Amgalan Enkhbayar 22135347
